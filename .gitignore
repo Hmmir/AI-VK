@@ -1,0 +1,62 @@
+# Игнорируем всё из родительских директорий
+../../*
+
+# Данные (слишком большие для GitHub)
+VK-LSVD/
+data/
+*.parquet
+!submission.parquet
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Logs
+*.log
+training.log
+training_output.log
+training_full.log
+
+# Submissions (кроме baseline)
+submissions/
+submission_output.parquet
+optimized_submission.parquet
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
